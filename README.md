@@ -31,7 +31,7 @@ Me chamo Lucas Jácomo Beffa, tenho 19 anos e sou natural de São Paulo. Conclu�
     title="SolidWorks"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.worldvectorlogo.com/logos/solidworks.svg" 
+    src="https://cdn.simpleicons.org/dassaultsystemes" 
 />
 <img 
     align="left" 

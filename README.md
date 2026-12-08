@@ -31,6 +31,14 @@ Me chamo Lucas Jácomo Beffa, tenho 19 anos e sou natural de São Paulo. Conclu�
     title="FUSION"
     width="30px" 
     style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/dassaultsystemes" 
+/>
+<img 
+    align="left" 
+    alt="FUSION" 
+    title="FUSION"
+    width="30px" 
+    style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fusion/fusion-original.svg" 
 />
 <img 

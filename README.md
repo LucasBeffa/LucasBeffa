@@ -31,7 +31,7 @@ Me chamo Lucas Jácomo Beffa, tenho 19 anos e sou natural de São Paulo. Conclu�
     title="SolidWorks"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/dassaultsystemes" 
+    src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/dassault-systemes/default.svg" 
 />
 <img 
     align="left" 
@@ -40,6 +40,15 @@ Me chamo Lucas Jácomo Beffa, tenho 19 anos e sou natural de São Paulo. Conclu�
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fusion/fusion-original.svg" 
+/>
+/>
+<img 
+    align="left" 
+    alt="MatLab" 
+    title="MatLab"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/matlab/default.svg" 
 />
 <img 
     align="left" 
